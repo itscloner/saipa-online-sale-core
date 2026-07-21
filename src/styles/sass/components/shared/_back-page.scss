@@ -1,0 +1,27 @@
+@use "../../abstracts/variables"as*;
+@use "../../abstracts/mixins"as*;
+
+.back-page {
+    box-shadow: 0 1rem 2rem rgba($color-black, .2);
+    padding: 1.5rem 4rem;
+
+    display: flex;
+    gap: 1rem;
+    border-radius: $default-border-radius;
+    cursor: pointer;
+    transition: all .2s;
+
+    position: absolute;
+    right: 8rem;
+
+    &:hover {
+        transform: scale(1.05) translateY(3px);
+    }
+
+    &__text {
+        font-size: $font-size-1-4;
+        font-family: $default-font-family;
+        color: $color-gray;
+    }
+
+}

@@ -1,0 +1,43 @@
+@use "../../abstracts/variables"as *;
+@use "../../abstracts/mixins"as *;
+
+.navigation {
+    @include flex-center;
+    margin-left: auto;
+    margin-right: 4rem;
+
+    &__lists {
+        display: flex;
+        list-style: none;
+        background-color: $color-gray-100;
+        border-radius: $default-border-radius;
+        padding: .4rem;
+
+    }
+
+    &__list {
+        padding: 1.2rem 1.6rem 0.8rem 1.6rem;
+        transition: all 0.2s;
+
+        &:hover {
+            background-color: $color-white;
+            padding: 1.2rem 1.6rem 0.8rem 1.6rem;
+            border-radius: $border-radius-1-2;
+        }
+    }
+
+    &__link {
+        display: flex;
+        gap: .8rem;
+        text-decoration: none;
+        font-size: $font-size-1-4;
+        font-family: $default-font-family;
+        color: $color-gray;
+    }
+
+    &__icon svg {
+        width: 2rem;
+        height: 2rem;
+        fill: $color-gray;
+    }
+}

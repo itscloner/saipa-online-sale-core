@@ -1,0 +1,33 @@
+    @use "../../abstracts/variables"as *;
+    @use "../../abstracts/mixins"as *;
+
+    .action-box {
+        display: flex;
+        gap: 1rem;
+    }
+
+    .action-card {
+        @include flex-between;
+        background-color: $color-gray-50;
+        padding: 1.2rem 1.6rem;
+        border-radius: $default-border-radius;
+
+        &__text-box {
+            @include flex-column;
+        }
+
+        &__text {
+            font-size: $font-size-1-4;
+            font-family: $font-family-BOLD;
+            font-weight: 800;
+            color: $color-gray;
+        }
+
+        &__sub {
+            font-size: $font-size-1-2;
+            font-family: $font-family-THIN;
+            font-weight: 400;
+            color: $color-gray;
+            width: 80%;
+        }
+    }

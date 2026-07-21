@@ -1,0 +1,26 @@
+@use "../../abstracts/variables"as *;
+
+.phone {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    flex-direction: row-reverse;
+    margin-left: 1rem;
+
+    &__icon svg {
+        width: 100%;
+        min-height: 4rem;
+        max-height: 4rem;
+        padding: .6rem;
+        border-radius: 50%;
+        background-color: $color-secondary-opacity-16;
+        fill: $color-secondary;
+    }
+
+    &__text {
+        direction: ltr;
+        font-family: $default-font-family;
+        font-size: $default-font-size;
+        color: $color-secondary;
+    }
+}

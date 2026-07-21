@@ -1,0 +1,13 @@
+@use "../../abstracts/mixins"as*;
+
+.intro-section {
+    flex: 0 0 50%;
+    @include flex-column;
+    gap: 4rem;
+
+    &__btns {
+        display: flex;
+        gap: 1rem;
+    }
+
+}
