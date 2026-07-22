@@ -28,7 +28,7 @@
 
         @include respond(tab-land) {
             display: none;
-            
+
             &--active {
                 background-color: $color-gray-100;
                 display: block;

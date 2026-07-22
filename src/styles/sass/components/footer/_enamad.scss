@@ -7,11 +7,23 @@
     border-radius: 16px;
     padding: 0.8rem 2.4rem;
 
+    @include respond(tab-port) {
+        flex-direction: column;
+    }
+
     &__text {
         width: 90%;
         font-size: $font-size-1-2;
         font-family: $font-family-MEDIUM;
         font-weight: 400;
         color: $color-gray;
+
+        @include respond(tab-port) {
+            order: 1;
+            margin-top: 1rem;
+            text-align: justify;
+        }
+
     }
+
 }

@@ -2,6 +2,10 @@
 @use "../../abstracts/mixins"as*;
 
 .support-links {
+    @include respond(tab-port) {
+        width: 100%;
+    }
+
     &__label {
         width: 100%;
         font-size: $font-size-1-4;
@@ -10,7 +14,7 @@
     }
 
     &__lists {
-        border-top: 1px solid $color-gray-200;
+        border-top: 1px solid $color-gray-300;
         margin-top: 1.5rem;
     }
 

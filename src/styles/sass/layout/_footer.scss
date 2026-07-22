@@ -29,5 +29,15 @@
     @include flex-between;
     padding: 0 4rem;
 
+    @include respond(tab-port) {
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: flex-start;
+
+      &>* {
+        padding: 2rem 0;
+      }
+    }
+
   }
 }
