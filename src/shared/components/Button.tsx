@@ -1,16 +1,25 @@
 import { ReactSVG } from "react-svg";
 
 interface IProps {
-  type?: "rounded";
+  type?: "svg";
   className?: string;
   text: string;
   btnType?: "submit" | "button" | "reset";
+  svgUrl?: string | any;
+  onClick?: () => void;
 }
 
-const Button = ({ type, className, text, btnType }: IProps) => {
+const Button = ({
+  type,
+  className,
+  text,
+  btnType,
+  svgUrl,
+  onClick,
+}: IProps) => {
   return (
-    <button type={btnType} className={`btn ${className}`}>
-      {type === "rounded" ? <ReactSVG src="svg/arrow-left.png" /> : text}
+    <button type={btnType} className={`btn ${className}`} onClick={onClick}>
+      {type === "svg" ? <ReactSVG src={svgUrl} /> : text}
     </button>
   );
 };

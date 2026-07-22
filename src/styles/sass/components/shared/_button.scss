@@ -2,7 +2,7 @@
 @use "../../abstracts/mixins"as *;
 
 .btn {
-  @include flex-center;
+  // @include flex-center;
   font-family: $font-family-THIN;
   font-size: $default-font-size;
   padding: 1rem 2rem; // 1rem 2rem
@@ -47,7 +47,7 @@
     color: $color-white;
     max-width: 4rem;
     max-height: 4rem;
-    border-radius: 50% !important;
+    border-radius: 50%;
   }
 
   &__bordered-orange {

@@ -13,7 +13,6 @@ import PopularLinkData from "../../utils/json/footer-popular-links.json";
 import SupportLinkData from "../../utils/json/footer-support-links.json";
 import ServicesLinkData from "../../utils/json/footer-service-links.json";
 import PreFooter from "./footer/PreFooter";
-import NavigationIntoApp from "./header/NavigationIntoApp";
 
 const Layout = () => {
   return (
@@ -22,16 +21,14 @@ const Layout = () => {
         <LogoHorizontal />
         <Navigation />
         <Phone />
-        <Button text="ورود/ثبت نام" className="btn__oranged" />
+        <Button text="ورود/ثبت نام" className="btn__oranged header__btn" />
       </header>
-
+      {/* 
       <main>
-        {/* <div className="container"> */}
         <Outlet />
-        {/* </div> */}
-      </main>
+      </main> */}
+
       <footer className="footer">
-        <PreFooter />
         <div className="container">
           <div className="footer__box">
             <LogoVertical />

@@ -1,5 +1,6 @@
 @use "../abstracts/variables"as*;
 @use "../abstracts/typography"as*;
+@use "../abstracts/mixins"as*;
 
 .header {
     background-color: $color-white;
@@ -8,4 +9,30 @@
     margin: 2.4rem;
 
     display: flex;
+    position: relative;
+
+
+    @include respond(tab-land) {
+        &__btn {
+            display: none;
+        }
+
+        &> :nth-child(1) {
+            order: 1; // Logo
+        }
+
+        &> :nth-child(2) {
+            order: 3; // Navigation
+        }
+
+        &> :nth-child(3) {
+            order: 2; // Phone
+        }
+
+        &> :nth-child(4) {
+            order: 4; // Button
+        }
+    }
+
+
 }
