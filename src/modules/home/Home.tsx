@@ -10,7 +10,6 @@ import Filter from "../../shared/content/Filter";
 import FiltersDATA from "../../utils/json/filter-card.json";
 import Products from "../../utils/json/products.json";
 
-import type { IProduct } from "../../types/product/product.type";
 import { useComponentStore } from "../../store/component.store";
 
 const Home = () => {
@@ -33,8 +32,16 @@ const Home = () => {
                 title="محصولات پرفروش"
                 slidesPerView={2}
                 spaceBetween={16}
+                breakpoints={{
+                  0: {
+                    slidesPerView: 1,
+                  },
+                  1200: {
+                    slidesPerView: 2,
+                  },
+                }}
               >
-                {Products.map((item: IProduct) => (
+                {Products.map((item) => (
                   <SwiperSlide>
                     <ProductCard
                       key={item.id}
@@ -49,7 +56,7 @@ const Home = () => {
               </Slider>
             </div>
 
-            <div className="filter-box">
+            {/* <div className="filter-box">
               <Slider title="طرح های فروش" slidesPerView={6} spaceBetween={24}>
                 {FiltersDATA.map((item: any) => {
                   return (
@@ -64,7 +71,7 @@ const Home = () => {
             <Filter />
 
             <div className="home__products">
-              {productFiltered.map((item: IProduct) => (
+              {productFiltered.map((item) => (
                 <ProductCard
                   key={item.id}
                   image={item.image}
@@ -77,7 +84,7 @@ const Home = () => {
 
             <div className="product-box">
               <Slider title="فروش فوری" slidesPerView={2} spaceBetween={16}>
-                {Products.map((item: IProduct) => (
+                {Products.map((item) => (
                   <SwiperSlide>
                     <ProductCard
                       key={item.id}
@@ -90,7 +97,7 @@ const Home = () => {
                   </SwiperSlide>
                 ))}
               </Slider>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>

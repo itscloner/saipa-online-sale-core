@@ -13,6 +13,7 @@ interface IProps {
   spaceBetween?: number;
   children: ReactNode;
   hasNavigation?: boolean;
+  breakpoints?: object | any;
 }
 
 const Slider = ({
@@ -20,6 +21,7 @@ const Slider = ({
   slidesPerView,
   spaceBetween,
   hasNavigation = true,
+  breakpoints,
   children,
 }: IProps) => {
   const nextRef = useRef<HTMLDivElement>(null);
@@ -47,6 +49,7 @@ const Slider = ({
       </div>
       <div className="slider__wrapper">
         <Swiper
+          breakpoints={breakpoints}
           slidesPerView={slidesPerView}
           spaceBetween={spaceBetween}
           modules={[Navigation, Autoplay]}

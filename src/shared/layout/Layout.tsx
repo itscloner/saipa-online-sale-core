@@ -23,10 +23,10 @@ const Layout = () => {
         <Phone />
         <Button text="ورود/ثبت نام" className="btn__oranged header__btn" />
       </header>
-      {/* 
+
       <main>
         <Outlet />
-      </main> */}
+      </main>
 
       <footer className="footer">
         <div className="container">

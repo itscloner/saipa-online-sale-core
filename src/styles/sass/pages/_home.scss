@@ -12,6 +12,18 @@
     url("/svg/vector.svg") right top no-repeat,
     rgba($color-gray-50, 0.5);
 
+
+
+  @include respond(tab-land) {
+    padding: 2rem 4.8rem;
+
+  }
+
+  @include respond(tab-port) {
+    padding: 2rem .5rem;
+
+  }
+
   &__content {
     @include flex-column;
     gap: 3rem;

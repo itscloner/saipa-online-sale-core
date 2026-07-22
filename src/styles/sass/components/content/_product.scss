@@ -126,10 +126,5 @@
     flex-direction: row;
     gap: 1rem;
     align-items: center;
-
-    @include respond(tab-land) {
-      @include flex-column;
-      align-items: normal;
-    }
   }
 }

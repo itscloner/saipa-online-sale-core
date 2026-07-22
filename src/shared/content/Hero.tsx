@@ -12,7 +12,7 @@ const Hero = () => {
             سایپا؛ همراه مسیر توسعه ایران
           </div>
           <div className="hero__content-text-2">
-            سـامـانه فــروش اینتـرنتـی <br /> گروه خودروسازی{" "}
+            سـامـانه فــروش اینتـرنتـی گروه خودروسازی{" "}
             <span className="hero__content-text-3">سایپا</span>
           </div>
           <div className="hero__content-text-4">همپای مهربان ایرانیان</div>
