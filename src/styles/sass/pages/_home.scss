@@ -34,16 +34,18 @@
     display: grid;
     gap: 2rem;
     grid-template-columns: repeat(3, 1fr);
+
+    @include respond(tab-land) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include respond(tab-port) {
+      grid-template-columns: repeat(1, 1fr);
+    }
   }
 }
 
 .product-box {
   display: flex;
-  gap: 3rem;
-}
-
-.filter-box {
-  //   display: grid;
-  grid-template-columns: repeat(6, 1fr);
   gap: 3rem;
 }

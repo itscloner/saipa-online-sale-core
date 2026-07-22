@@ -56,8 +56,29 @@ const Home = () => {
               </Slider>
             </div>
 
-            {/* <div className="filter-box">
-              <Slider title="طرح های فروش" slidesPerView={6} spaceBetween={24}>
+            <div className="filter-box">
+              <Slider
+                title="طرح های فروش"
+                slidesPerView={6}
+                spaceBetween={24}
+                breakpoints={{
+                  0: {
+                    slidesPerView: 1,
+                  },
+                  320: {
+                    slidesPerView: 1,
+                  },
+                  640: {
+                    slidesPerView: 2,
+                  },
+                  1200: {
+                    slidesPerView: 4,
+                  },
+                  1800: {
+                    slidesPerView: 6,
+                  },
+                }}
+              >
                 {FiltersDATA.map((item: any) => {
                   return (
                     <SwiperSlide>
@@ -81,23 +102,6 @@ const Home = () => {
                 />
               ))}
             </div>
-
-            <div className="product-box">
-              <Slider title="فروش فوری" slidesPerView={2} spaceBetween={16}>
-                {Products.map((item) => (
-                  <SwiperSlide>
-                    <ProductCard
-                      key={item.id}
-                      image={item.image}
-                      logo={item.logo}
-                      title={item.title}
-                      label={item.label}
-                      ratio="product-land"
-                    />
-                  </SwiperSlide>
-                ))}
-              </Slider>
-            </div> */}
           </div>
         </div>
       </div>
