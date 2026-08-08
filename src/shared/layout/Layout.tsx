@@ -12,7 +12,6 @@ import Enamad from "./footer/Enamad";
 import PopularLinkData from "../../utils/json/footer-popular-links.json";
 import SupportLinkData from "../../utils/json/footer-support-links.json";
 import ServicesLinkData from "../../utils/json/footer-service-links.json";
-import PreFooter from "./footer/PreFooter";
 
 const Layout = () => {
   return (

@@ -11,26 +11,25 @@
     display: flex;
     position: relative;
 
-
     @include respond(tab-land) {
         &__btn {
             display: none;
         }
 
         &> :nth-child(1) {
-            order: 1; // Logo
+            order: 1;
         }
 
         &> :nth-child(2) {
-            order: 3; // Navigation
+            order: 3;
         }
 
         &> :nth-child(3) {
-            order: 2; // Phone
+            order: 2;
         }
 
         &> :nth-child(4) {
-            order: 4; // Button
+            order: 4;
         }
     }
 
